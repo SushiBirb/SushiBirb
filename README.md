@@ -24,7 +24,6 @@ Repositories where I am the original author.
 | **[FlyAway](https://github.com/SushiBirb/FlyAway)** | Java, JavaScript, PHP, C++, MySQL | Badge-scan access control system built for Jefferson County Public Schools to verify early-leave authorization, with a hardened role-validated MySQL schema. Started from the `Aspectious/FlyAway` prototype and substantially rebuilt. 1st Place, Kentucky TSA State Software Development. |
 | **[scushi.dev](https://github.com/SushiBirb/scushi.dev)** | Astro 5, TypeScript, Tailwind, Caddy | Portfolio and infrastructure dossier. Self-hosted on Proxmox with Caddy behind a Cloudflare Zero Trust tunnel and strict HTTP security headers. |
 | **[slaytheland](https://github.com/SushiBirb/slaytheland)** | Quickshell (QML), Hyprland, GLSL | A Slay the Princess desktop shell for Hyprland with animated pencil-boil shaders and dynamic parallax. |
-| **[TidalLuna-SpotifyStats](https://github.com/SushiBirb/TidalLuna-SpotifyStats)** | TypeScript | Spotify listening-statistics integration for the TIDAL desktop client. |
 
 ---
 
