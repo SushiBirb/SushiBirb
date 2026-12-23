@@ -11,7 +11,7 @@ Computer Information Systems sophomore at the University of Louisville, dual-con
 - **Security & Network Defense** — Proxmox VE 8 lab running CrowdSec IPS with kernel `nftables` bouncers driving 26,450+ dynamic IP bans, Maltrail IDS for C2 and DNS-exfiltration detection, ntopng/nDPI for Layer 2–7 flow telemetry, and authoritative AdGuard Home DNS-over-HTTPS with `iptables` DNAT interception of rogue port 53. Alerts dispatch through a Signal REST API bus validated against 10 controlled attack vectors.
 - **Systems & Infrastructure** — Arch and Debian Linux, Proxmox LXC, Docker, Caddy v2, Cloudflare Zero Trust, Redis, CouchDB, MariaDB, TrueNAS, Cisco IOS switching. Everything sits on a `/22` dual-stack LAN behind a dedicated transit-gateway chokepoint.
 - **Software** — Java, TypeScript, C++20, Python, Rust. Web dashboards and full-stack systems, security automation, and ARM32 ELF reverse engineering in Ghidra.
-- **Desktop** — Hyprland and Quickshell shells, GLSL shaders, and colour-synchronised theming, when the lab is behaving.
+- **Desktop** — Hyprland and Quickshell shells, GLSL shaders, and color-synchronised theming, when the lab is behaving.
 
 ---
 
